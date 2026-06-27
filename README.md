@@ -68,6 +68,3 @@ uiu-admission-bot/
 ```
 
 ---
-
-## Contact
-UIU Admission Office: admission@uiu.ac.bd | +880 9604-848848
