@@ -1,0 +1,386 @@
+======================================
+UNITED INTERNATIONAL UNIVERSITY (UIU) 
+======================================
+
+--- ABOUT UIU ---
+United International University (UIU) is a top-ranked private research university in Dhaka, Bangladesh.
+Established: 2003 | Motto: "Quest for Excellence"
+Location: United City, Madani Avenue, Badda, Dhaka-1212
+Website: www.uiu.ac.bd | Admission Portal: admission.uiu.ac.bd
+Phone: +880 9604-848848 | Email: info@uiu.ac.bd | Admission: admission@uiu.ac.bd
+UIU is the top-ranked private university in Bangladesh according to QS World Rankings.
+UIU has 15,000+ students, 200+ full-time faculty, 48+ clubs and forums, and 200+ yearly events.
+
+--- SCHOOLS AND PROGRAMS OVERVIEW ---
+UIU offers 12 undergraduate programs from 4 different schools:
+
+School of Business and Economics (SoBE):
+- Bachelor of Business Administration (BBA)
+- BBA in Accounting and Information Systems (BBA in AIS)
+- Bachelor of Science in Economics (BSc Economics)
+
+School of Science and Engineering (SoSE):
+- BSc in Civil Engineering (CE)
+- BSc in Data Science (BSDS)
+- BSc in Computer Science and Engineering (CSE)
+- BSc in Electrical and Electronic Engineering (EEE)
+
+School of Humanities and Social Sciences (SoHSS):
+- BSS in Environment and Development Studies (BSSEDS / EDS)
+- BSS in Media Studies and Journalism (MSJ)
+- BA in English
+
+School of Life Sciences (SoLS):
+- Bachelor of Pharmacy (B.Pharm)
+- Bachelor of Science in Biotechnology and Genetic Engineering (BSBGE)
+
+Graduate Programs offered at UIU:
+- MSc in Computer Science and Engineering (MSCSE)
+- Master of Business Administration (MBA)
+- Executive MBA (EMBA)
+- Master of International Human Resource Management (MIHRM)
+- MSc in Economics (MSECO)
+- MSc in Electrical and Electronic Engineering (MSEEE)
+More info: https://www.uiu.ac.bd/admission/graduate-program/
+
+--- GENERAL ADMISSION REQUIREMENTS (UNDERGRADUATE) ---
+For Science/Engineering programs (CSE, EEE, CE, Data Science, Pharmacy, Biotechnology):
+- SSC GPA minimum: 3.50
+- HSC GPA minimum: 3.50
+- O-Level: Minimum 5 subjects passed, B grade or above in Math and English
+- A-Level: Minimum 2 subjects passed
+
+For Business programs (BBA, BBA in AIS, Economics):
+- Minimum GPA 2.5 in SSC and HSC or 2nd division/equivalent
+- Students with GPA 2.00 in either exam must have combined GPA of 6.00
+- O-Level: 5 subjects passed; A-Level: 2 subjects (Math required)
+- SAT score of minimum 1000 (with 400+ verbal) exempts from UIU admission test
+
+For Humanities programs (English, MSJ, EDS):
+- SSC GPA minimum: 3.00
+- HSC GPA minimum: 3.00
+
+Admission test: Written exam on English, Mathematics, and Analytical Skills.
+Students with both SSC and HSC GPA of 5.00 are EXEMPT from the admission test.
+
+--- BBA PROGRAM (Bachelor of Business Administration) ---
+School: School of Business and Economics (SoBE)
+Website: https://sobe.uiu.ac.bd/bba/
+Duration: 4 years (12 trimesters)
+Total Credits: 125 (Single Major) | 137 (Minor) | 143 (Second Major in Economics) | 146 (Double Major)
+
+Vision: To produce quality graduates with state-of-the-art skills and solid understanding of modern business in South Asia.
+Mission: To prepare graduates for roles in the ever-changing competitive business environment.
+
+BBA Major Areas (10 majors available):
+1. Marketing
+2. Finance and Fintech
+3. Accounting
+4. Human Resource Management
+5. International Business
+6. Management Information System (MIS)
+7. Supply Chain Management
+8. Business Analytics
+9. Technology Management
+10. Business Innovations and Entrepreneurship
+
+Minor options: Any major area (except own declared major), or Economics.
+
+Program Structure (Single Major):
+- Core Business Courses: 66 Credits
+- General Education (GED) Courses: 35 Credits
+- Major Elective Courses: 21 Credits
+- Internship/Project: 3 Credits
+- Total: 125 Credits
+
+Degree Requirements:
+- Minimum 125 credits including 3-credit internship/project
+- Internship/project must be passed with at least grade C
+- Minimum CGPA of 2.00
+
+Admission Requirements for BBA:
+- Minimum GPA 2.5 in SSC and HSC
+- Students with GPA 2.00 in one exam must have combined GPA of 6.00
+- O-Level: 5 subjects; A-Level: 2 subjects with Mathematics
+- Admission test: English, Mathematics, Analytical Skills
+
+Credit Transfer: Maximum 60 credit hours (20 courses) can be transferred with at least grade B from a reputed institution.
+
+--- BBA IN AIS (Accounting and Information Systems) ---
+School: School of Business and Economics (SoBE)
+Website: https://sobe.uiu.ac.bd/bba-in-ais/
+Full Name: BBA in Accounting and Information Systems
+
+Objectives of BBA in AIS:
+- Develop knowledge and skills in business and accounting
+- Prepare students for executive roles in private, government, and social sector organizations
+- Equip students to sit for national and global professional accounting exams (e.g. ICAB, ACCA, CPA)
+- Develop moral and personality grooming
+- Build competence for research, education, and training
+
+The program combines interdisciplinary coverage of business and social science education, focusing on accounting practice in the modern digital environment.
+
+Program Requirements: https://sobe.uiu.ac.bd/bba-in-ais/program-requirements/batch-spring-2023-to-onward/
+
+--- BSc ECONOMICS ---
+School: School of Business and Economics (SoBE)
+Website: https://sobe.uiu.ac.bd/economics/
+The Economics program provides strong theoretical and quantitative foundations for careers in research, policy, finance, and public service.
+
+--- CSE PROGRAM (Computer Science and Engineering) ---
+School: School of Science and Engineering (SoSE)
+Website: https://cse.uiu.ac.bd/
+Full Name: Bachelor of Science in Computer Science and Engineering (BSc CSE)
+Duration: 4 years (12 trimesters)
+Total Credits: 136
+
+About CSE at UIU:
+The CSE Department is one of the most prestigious departments at UIU. The department has been involved in several funded research projects under Thrust/Emerging Areas, Modernization, and Industry-Institution Interaction programs. UIU CSE is top-ranked in Bangladesh by QS World Rankings.
+
+Key Achievements of UIU CSE:
+- UIU Mars Rover Team: 1st in Asia, 3rd in the World at University Rover Challenge (URC) — 3 times in a row
+- UIU Mars Rover Team: Asia No. 1, World No. 3 at URC 2026
+- International Blockchain Olympiad 2023: World Champion (Gold Winner)
+- IEB (Institution of Engineers Bangladesh) accredited program
+- QS World Ranked, QS Asia Ranked, THE Impact Ranked
+
+BSc CSE Admission Requirements:
+- SSC GPA minimum: 3.50
+- HSC GPA minimum: 3.50
+- O-Level: 5 subjects with B or above in Math and English
+- A-Level: Minimum 2 subjects
+
+BSc CSE Program Includes:
+- Core CSE courses (algorithms, data structures, programming, networking, databases, AI, etc.)
+- Specialized elective tracks
+- Undergraduate thesis/project
+- Total: 136 credits
+
+MSc in CSE (Graduate Program):
+- Available tracks: Multiple specialized research and coursework tracks
+- Target: Fresh undergraduates and ICT professionals
+- Admission requirement: BSc CSE or related field, minimum CGPA 2.50
+- Website: https://cse.uiu.ac.bd/graduate-program/
+
+CSE Department Facts:
+- 200+ full-time faculty members
+- 32 funded research projects
+- Tk 5 Crore in research grants
+- Strong industry connections and alumni network
+
+--- BSc DATA SCIENCE ---
+School: School of Science and Engineering (SoSE)
+Website: https://datascience.uiu.ac.bd/
+Full Name: Bachelor of Science in Data Science (BSDS)
+
+About Data Science:
+The BSc Data Science program is a modern interdisciplinary program combining statistics, computer science, and domain knowledge to prepare students for the data-driven economy.
+
+Program Highlights:
+- Covers machine learning, data analytics, big data, AI, and statistical modeling
+- Strong industry relevance for careers in tech, finance, healthcare, and research
+- Curriculum: https://datascience.uiu.ac.bd/ug-program/curriculum/
+- Requirements: https://datascience.uiu.ac.bd/ug-program/program-requirement/
+
+--- EEE PROGRAM (Electrical and Electronic Engineering) ---
+School: School of Science and Engineering (SoSE)
+Website: https://eee.uiu.ac.bd/
+Full Name: BSc in Electrical and Electronic Engineering
+Duration: 4 years | Total Credits: 136
+
+The EEE department offers a comprehensive program covering circuits, electronics, power systems, telecommunications, and control systems. Strong research and lab facilities available.
+
+MSc in EEE also available for graduate students.
+
+--- CIVIL ENGINEERING ---
+School: School of Science and Engineering (SoSE)
+Website: https://ce.uiu.ac.bd/
+Full Name: BSc in Civil Engineering (CE)
+Duration: 4 years | Total Credits: 136
+
+The Civil Engineering program covers structural engineering, geotechnical engineering, transportation, environmental engineering, and construction management.
+
+--- ENVIRONMENT AND DEVELOPMENT STUDIES (EDS) ---
+School: School of Humanities and Social Sciences (SoHSS)
+Website: https://eds.uiu.ac.bd/
+Full Name: BSS in Environment and Development Studies (BSSEDS)
+
+The EDS program focuses on the complex relationship between the environment and human development, preparing graduates for careers in policy, NGOs, research, and international organizations.
+
+--- MEDIA STUDIES AND JOURNALISM (MSJ) ---
+School: School of Humanities and Social Sciences (SoHSS)
+Website: https://msj.uiu.ac.bd/
+Full Name: BSS in Media Studies and Journalism
+
+The MSJ program trains students in journalism, broadcasting, digital media, media ethics, and communication theory. Graduates work in media houses, PR, advertising, and digital content creation.
+
+--- BA IN ENGLISH ---
+School: School of Humanities and Social Sciences (SoHSS)
+Website: https://english.uiu.ac.bd/
+Full Name: Bachelor of Arts in English Language and Literature
+
+The English program covers literature, linguistics, creative writing, and language skills. Graduates pursue careers in teaching, writing, translation, publishing, and communications.
+
+Admission: SSC and HSC minimum GPA 3.00 each.
+
+--- PHARMACY ---
+School: School of Life Sciences (SoLS)
+Website: https://pharmacy.uiu.ac.bd/
+Full Name: Bachelor of Pharmacy (B.Pharm)
+
+The Pharmacy program provides comprehensive education in pharmaceutical sciences including pharmacology, medicinal chemistry, clinical pharmacy, and drug development. Graduates work in pharmaceutical companies, hospitals, and research institutions.
+
+--- BIOTECHNOLOGY AND GENETIC ENGINEERING (BGE) ---
+School: School of Life Sciences (SoLS)
+Website: https://bge.uiu.ac.bd/
+Full Name: BSc in Biotechnology and Genetic Engineering (BSBGE)
+
+The BGE program covers molecular biology, genetics, bioinformatics, cell biology, and biotechnology applications. Graduates pursue careers in biotech companies, research institutions, and healthcare.
+
+--- TUITION FEES ---
+BSc CSE: BDT 6,500 per credit x 136 credits = approx BDT 8,84,000 total
+BSc EEE: BDT 6,500 per credit x 136 credits = approx BDT 8,84,000 total
+BSc CE: BDT 6,500 per credit x 136 credits = approx BDT 8,84,000 total
+BBA: BDT 5,500 per credit x 125 credits = approx BDT 6,87,500 total
+MSc CSE: BDT 8,000 per credit x 36 credits = approx BDT 2,88,000 total
+MBA: BDT 7,500 per credit x 60 credits = approx BDT 4,50,000 total
+
+Additional fees per semester:
+- Admission fee: BDT 5,000 (one-time only)
+- Registration fee: BDT 2,000 per semester
+- Student activity fee: BDT 500 per semester
+
+Full fee details: https://uiu.ac.bd/admission/tuition-fees-payment-policies/tuition-fees-waiver/
+
+--- SCHOLARSHIPS AND WAIVERS ---
+Merit Scholarship based on SSC + HSC results:
+- Both GPA 5.00: 100% tuition waiver for first semester
+- Both GPA 4.75 to 4.99: 50% tuition waiver for first semester
+- Both GPA 4.50 to 4.74: 25% tuition waiver for first semester
+
+Departmental Scholarship based on CGPA (each semester):
+- CGPA 3.90 and above: 50% tuition waiver
+- CGPA 3.75 and above: 25% tuition waiver
+
+Freedom Fighter Quota: Children and grandchildren of freedom fighters receive special fee concession.
+District Quota: Some seats reserved for students from different districts of Bangladesh.
+
+--- SEMESTERS AND INTAKES ---
+UIU follows a trimester system:
+- Spring Semester: January to April (Admission: November to December)
+- Summer Semester: May to August (Admission: March to April)
+- Fall Semester: September to December (Admission: July to August)
+
+--- ADMISSION PROCESS ---
+Step 1: Download or collect admission form from admission.uiu.ac.bd
+Step 2: Fill form and attach required documents
+Step 3: Submit form with documents and application fee
+Step 4: Appear for admission test if required
+Step 5: Check results on UIU website or admission office
+Step 6: Complete enrollment by paying fees and submitting original documents
+
+Required Documents:
+- SSC and HSC marksheets and certificates (originals + photocopies)
+- Birth certificate
+- National ID card or passport
+- 4 passport-size photographs
+- Application fee receipt
+
+--- GRADING SYSTEM ---
+UIU uses a 4.00 GPA scale:
+A+ = 4.00 (90-100%)
+A  = 3.75 (85-89%)
+A- = 3.50 (80-84%)
+B+ = 3.25 (75-79%)
+B  = 3.00 (70-74%)
+B- = 2.75 (65-69%)
+C+ = 2.50 (60-64%)
+C  = 2.25 (55-59%)
+D  = 2.00 (50-54%)
+F  = 0.00 (Below 50%)
+
+Minimum passing grade: D (2.00)
+Minimum CGPA to continue: 2.00
+
+--- CAMPUS AND FACILITIES ---
+- Modern computer labs with high-speed internet
+- Well-stocked central library with digital resources and DSpace repository
+- Cafeteria and student lounge
+- Auditorium and seminar rooms
+- Prayer room and medical center
+- Student counseling center
+- Shuttle bus service for students (schedule at uiu.ac.bd)
+- 48+ student clubs and forums
+- UIU does NOT have on-campus dormitory but assists students in finding nearby accommodation
+
+--- CREDIT TRANSFER ---
+UIU accepts credit transfer from other recognized universities.
+Apply at the time of admission.
+Maximum 30% of total credits can be transferred (or up to 60 credits for BBA).
+Transferred courses must be equivalent in content and credit hours.
+Minimum grade B required for transfer eligibility.
+
+--- FREQUENTLY ASKED QUESTIONS ---
+
+Q: What programs does UIU offer?
+A: UIU offers 12 undergraduate programs across 4 schools: SoBE (BBA, BBA in AIS, BSc Economics), SoSE (CSE, EEE, CE, Data Science), SoHSS (EDS, MSJ, BA English), SoLS (Pharmacy, Biotechnology). Graduate programs include MSc CSE, MBA, EMBA, MIHRM, MSc Economics, MSc EEE.
+
+Q: Which school offers BBA?
+A: BBA, BBA in AIS, and BSc Economics are offered by the School of Business and Economics (SoBE).
+
+Q: What is the difference between BBA and BBA in AIS?
+A: BBA is a general business degree with 10 specialization majors. BBA in AIS (Accounting and Information Systems) is a specialized program focused on accounting, financial reporting, and information systems, designed to prepare students for professional accounting exams like ICAB and ACCA.
+
+Q: Which school offers CSE?
+A: CSE, EEE, Civil Engineering, and Data Science are offered by the School of Science and Engineering (SoSE).
+
+Q: Is Data Science a new program at UIU?
+A: Yes, BSc Data Science (BSDS) is a relatively new program at UIU under SoSE, available at datascience.uiu.ac.bd.
+
+Q: What is special about UIU CSE?
+A: UIU CSE is the top-ranked CSE department in Bangladesh. Notable achievements include: 1st in Asia and 3rd in the World at University Rover Challenge (URC) three times in a row, World Champion at International Blockchain Olympiad 2023, IEB accreditation, and QS World Rankings recognition.
+
+Q: Can I apply without taking the admission test?
+A: Students with both SSC and HSC GPA of 5.00 are exempt from the admission test.
+
+Q: Is there a hostel at UIU?
+A: No on-campus dormitory. UIU assists students in finding accommodation near campus.
+
+Q: What is the medium of instruction?
+A: All programs are conducted fully in English.
+
+Q: Can I change my department after admission?
+A: Department transfer is possible within the first semester with approval from both departments.
+
+Q: Does UIU offer installment for fees?
+A: Yes, UIU allows fee payment in installments within the semester. Contact the accounts office.
+
+Q: How long are undergraduate programs?
+A: Typically 4 years (12 trimesters) for regular students.
+
+Q: How long are graduate programs?
+A: Typically 1.5 to 2 years depending on the program.
+
+Q: Is there a quota system at UIU?
+A: Yes. UIU has freedom fighter quota, district-based seat reservations, and merit-based waivers.
+
+Q: What clubs are available at UIU?
+A: UIU has 48+ clubs and forums covering technology, culture, sports, debate, photography, business, and more.
+
+Q: What is UCAM?
+A: UCAM is UIU's online student portal for course registration, results, fees, and academic records. Available at ucam.uiu.ac.bd.
+
+Q: What is eLMS?
+A: eLMS is UIU's e-Learning Management System for online course materials, assignments, and communication. Available at elms.uiu.ac.bd.
+
+Q: Does UIU offer international programs?
+A: Yes, UIU offers Double Degree Programs and has international collaborations with foreign partner universities through CIAC (Center for International Affairs and Collaboration).
+
+--- CONTACT INFORMATION ---
+Admission Office: admission@uiu.ac.bd
+General: info@uiu.ac.bd
+Phone: +880 9604-848848
+Address: United City, Madani Avenue, Badda, Dhaka-1212
+Office Hours: Saturday to Thursday, 9:00 AM to 5:00 PM
+Website: www.uiu.ac.bd
+Apply Online: admission.uiu.ac.bd
